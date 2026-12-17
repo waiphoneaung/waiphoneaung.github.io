@@ -53,7 +53,7 @@
       q5Title: '日本語弁論大会<br>第2位', q5Desc: '「語り合おう in Nagasaki」2026年',
       contactTitle: 'お問い合わせ', contactHeading: 'お気軽にご連絡ください',
       contactText: '2028年3月卒業予定で、Web開発者・ITエンジニアの正社員を目指しています。開発したプロジェクトのコードはGitHubで公開していますので、ぜひご覧ください。',
-      contactLocationLabel: '所在地', contactLocationValue: '長崎県長崎市',
+      contactEmailLabel: 'メールアドレス', contactLocationLabel: '所在地', contactLocationValue: '長崎県長崎市',
       contactBtn: 'GitHubプロフィールを見る'
     },
     mm: {
@@ -114,7 +114,7 @@
       q5Title: 'ဂျပန်ဘာသာ မိန့်ခွန်းပြိုင်ပွဲ<br>ဒုတိယဆု', q5Desc: '「語り合おう in Nagasaki」2026',
       contactTitle: 'ဆက်သွယ်ရန်', contactHeading: 'အားမနာဘဲ ဆက်သွယ်ပါ',
       contactText: '2028 ခုနှစ် မတ်လတွင် ကျောင်းပြီးမည်ဖြစ်ပြီး Web developer / IT engineer အဖြစ် အမြဲတမ်းဝန်ထမ်းအလုပ် ရရှိရန် ရည်ရွယ်ထားပါတယ်။ ဖန်တီးထားသော ပရောဂျက်များ၏ code ကို GitHub တွင် ထုတ်ဝေထားသောကြောင့် ကြည့်ရှုပေးပါ။',
-      contactLocationLabel: 'တည်နေရာ', contactLocationValue: 'နာဂါဆာကီမြို့၊ နာဂါဆာကီခရိုင် (Nagasaki, Japan)',
+      contactEmailLabel: 'အီးမေးလ်', contactLocationLabel: 'တည်နေရာ', contactLocationValue: 'နာဂါဆာကီမြို့၊ နာဂါဆာကီခရိုင် (Nagasaki, Japan)',
       contactBtn: 'GitHub profile ကြည့်ရန်'
     },
     en: {
@@ -175,7 +175,7 @@
       q5Title: 'Japanese Speech Contest<br>2nd Place', q5Desc: '“Katari Aou in Nagasaki”, 2026',
       contactTitle: 'お問い合わせ', contactHeading: 'Please feel free to get in touch',
       contactText: 'I graduate in March 2028 and am aiming for a full-time role as a web developer / IT engineer. The code for my projects is published on GitHub, so please take a look.',
-      contactLocationLabel: 'Location', contactLocationValue: 'Nagasaki City, Nagasaki, Japan',
+      contactEmailLabel: 'Email', contactLocationLabel: 'Location', contactLocationValue: 'Nagasaki City, Nagasaki, Japan',
       contactBtn: 'View GitHub profile'
     }
   };
